@@ -1,0 +1,154 @@
+{
+  "meta": {
+    "schema_version": 2,
+    "game": "Free Fire / Free Fire MAX (iOS ARM64)",
+    "mode": "dynamic_localplayer_ram_scan",
+    "notes": "Auto-scans live LocalPlayer RAM via Mindze KRW. No manual 0x0 offset required."
+  },
+  "skins": [
+    {
+      "id": "outfit_criminal_red",
+      "name": "Quỷ Dạ Xoa Đỏ (Red Criminal)",
+      "category": "outfit",
+      "source_item_id": 203000001,
+      "target_skin_id": 203000462,
+      "enabled": false
+    },
+    {
+      "id": "outfit_criminal_purple",
+      "name": "Quỷ Dạ Xoa Tím (Purple Criminal)",
+      "category": "outfit",
+      "source_item_id": 203000001,
+      "target_skin_id": 203000465,
+      "enabled": false
+    },
+    {
+      "id": "outfit_sakura",
+      "name": "Hoa Anh Đào S1 (Sakura Bundle)",
+      "category": "outfit",
+      "source_item_id": 203000002,
+      "target_skin_id": 203000011,
+      "enabled": false
+    },
+    {
+      "id": "outfit_hiphop",
+      "name": "Hip Hop S2 (Season 2 Bundle)",
+      "category": "outfit",
+      "source_item_id": 203000002,
+      "target_skin_id": 203000024,
+      "enabled": false
+    },
+    {
+      "id": "outfit_cobra_rage",
+      "name": "Mãng Xà Huyền Thoại (Cobra Rage)",
+      "category": "outfit",
+      "source_item_id": 203000003,
+      "target_skin_id": 203001256,
+      "enabled": false
+    },
+    {
+      "id": "outfit_angelic_pants",
+      "name": "Quần Thiên Thần Xanh (Angelic Pants)",
+      "category": "outfit",
+      "source_item_id": 204000001,
+      "target_skin_id": 204000095,
+      "enabled": false
+    },
+    {
+      "id": "weapon_m1887_onepunch",
+      "name": "M1887 One Punch Man",
+      "category": "weapon",
+      "source_item_id": 101000031,
+      "target_skin_id": 907102201,
+      "enabled": false
+    },
+    {
+      "id": "weapon_m1887_sterling",
+      "name": "M1887 Hỏa Ngục (Sterling Conqueror Lv.7)",
+      "category": "weapon",
+      "source_item_id": 101000031,
+      "target_skin_id": 907103507,
+      "enabled": false
+    },
+    {
+      "id": "weapon_mp40_cobra",
+      "name": "MP40 Mãng Xà (Predatory Cobra Lv.7)",
+      "category": "weapon",
+      "source_item_id": 101000015,
+      "target_skin_id": 907102407,
+      "enabled": false
+    },
+    {
+      "id": "weapon_ak_draco",
+      "name": "AK47 Rồng Xanh (Blue Flame Draco Lv.7)",
+      "category": "weapon",
+      "source_item_id": 101000001,
+      "target_skin_id": 907101907,
+      "enabled": false
+    },
+    {
+      "id": "weapon_scar_megalodon",
+      "name": "SCAR Cá Mập Đen (Megalodon Alpha Lv.7)",
+      "category": "weapon",
+      "source_item_id": 101000005,
+      "target_skin_id": 907102107,
+      "enabled": false
+    },
+    {
+      "id": "weapon_ump_booyah",
+      "name": "UMP Phong Cách Booyah (Lv.7)",
+      "category": "weapon",
+      "source_item_id": 101000014,
+      "target_skin_id": 907102807,
+      "enabled": false
+    },
+    {
+      "id": "weapon_fist_cobra",
+      "name": "Nắm Đấm Hỏa Quyền (Cobra Fist)",
+      "category": "weapon",
+      "source_item_id": 907100001,
+      "target_skin_id": 907102410,
+      "enabled": false
+    },
+    {
+      "id": "bag_angelic",
+      "name": "Ba lô Thiên Thần (Angelic Backpack)",
+      "category": "bag",
+      "source_item_id": 201000001,
+      "target_skin_id": 201000312,
+      "enabled": false
+    },
+    {
+      "id": "bag_dragon",
+      "name": "Ba lô Rồng Lửa (Dragon Scales)",
+      "category": "bag",
+      "source_item_id": 201000001,
+      "target_skin_id": 201000188,
+      "enabled": false
+    },
+    {
+      "id": "emote_throne",
+      "name": "Hành động Ngai Vàng (FFWC Throne)",
+      "category": "emote",
+      "source_item_id": 909000001,
+      "target_skin_id": 909000014,
+      "enabled": false
+    },
+    {
+      "id": "emote_flag",
+      "name": "Hành động Cắm Cờ Hải Tặc (Pirate Flag)",
+      "category": "emote",
+      "source_item_id": 909000001,
+      "target_skin_id": 909000034,
+      "enabled": false
+    },
+    {
+      "id": "emote_lol",
+      "name": "Hành động Cười Lăn (LOL)",
+      "category": "emote",
+      "source_item_id": 909000001,
+      "target_skin_id": 909000010,
+      "enabled": false
+    }
+  ]
+}
