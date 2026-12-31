@@ -1,0 +1,21 @@
+name: Build SkinModPlugin macOS-14
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/build_skinmod_14.yml'
+jobs:
+  build:
+    runs-on: macos-14
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compile SkinModPlugin.dylib
+        working-directory: SkinModPlugin
+        run: |
+          SDK=$(xcrun --sdk iphoneos --show-sdk-path)
+          xcrun --sdk iphoneos clang++ -arch arm64 -isysroot "$SDK" -miphoneos-version-min=14.0 -dynamiclib -std=c++17 -fobjc-arc -O2 -Wall -install_name @executable_path/Frameworks/SkinModPlugin.dylib -framework UIKit -framework Foundation -framework QuartzCore -framework CoreGraphics -framework Security SkinModPlugin.mm SkinEngine.mm AimTargetEngine.mm GuestResetManager.mm -o SkinModPlugin.dylib
+          codesign --force --sign - SkinModPlugin.dylib
+      - uses: actions/upload-artifact@v4
+        with:
+          name: SkinModPlugin-dylib
+          path: SkinModPlugin/SkinModPlugin.dylib
